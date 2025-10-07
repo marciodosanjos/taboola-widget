@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Widget Taboola Responsivo</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="taboola-widget">
+        <div class="widget-header">
+          <h2 id="header-text">You might like</h2>
+          <div class="disclosure">
+            <span>Sponsored Links by Taboola</span>
+            <svg
+              class="disclosure-icon"
+              viewBox="0 0 24 24"
+              width="16"
+              height="16"
+            >
+              <path
+                d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"
+              />
+            </svg>
+          </div>
+        </div>
+
+        <div class="widget-content">
+          <div class="recommendations-grid" id="widget-content">
+            <div class="loading">
+              <div class="spinner"></div>
+              <p>Loading recommendations...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
